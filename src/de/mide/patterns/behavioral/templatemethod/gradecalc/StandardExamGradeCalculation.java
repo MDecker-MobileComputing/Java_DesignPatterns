@@ -127,34 +127,18 @@ public class StandardExamGradeCalculation extends AbstractGradeCalculation {
 	protected String averagePoints2FinalGrade( double averagePoints ) {
 
 		final double gradeOriginal = -3.0/50 * averagePoints + 7;
-		
-		// truncate all decimals but the first one 
+		 
 		final BigDecimal bigDecimal = new BigDecimal( gradeOriginal );
 		double gradeRounded = bigDecimal.setScale( 1, HALF_UP ).doubleValue();		 
 		
 		if ( gradeRounded > 5.0 ) { gradeRounded = 5.0; }
 		
 		String gradeText = "";
-        if ( gradeRounded <= 1.5 ) {
-        	
-        	gradeText = "Excellent";
-            
-        } else if ( gradeRounded <= 2.5 ) {
-        	
-        	gradeText = "Good";
-            
-        } else if ( gradeRounded <= 3.5 ) {
-        	
-        	gradeText = "Satisfactory";
-            
-        } else if ( gradeRounded <= 4.5 ) {
-        	
-        	gradeText = "Sufficient";
-            
-        } else {
-        	
-        	gradeText = "Insufficient";
-        }		
+        if (      gradeRounded <= 1.5 ) { gradeText = "Excellent";    }         	        	            
+        else if ( gradeRounded <= 2.5 ) { gradeText = "Good";         }        	        	           
+        else if ( gradeRounded <= 3.5 ) { gradeText = "Satisfactory"; }        	        	           
+        else if ( gradeRounded <= 4.5 ) { gradeText = "Sufficient";   }
+        else                            { gradeText = "Insufficient"; }        	        	        		
 				
 		return gradeRounded + " (" + gradeText + ")";
 	}
