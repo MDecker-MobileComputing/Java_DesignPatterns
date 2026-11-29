@@ -24,7 +24,7 @@ public class Main {
 	 * 
 	 * @throws GradeException Invalid point values passed
 	 */
-	public static void main( String[] args ) throws GradeException {
+	public static void main( String[] args ) {
 
 		System.out.println( "\n## Mock Exam ##\n" );
 		
@@ -43,6 +43,7 @@ public class Main {
 		perform( new double[]{ -5.0, 90.0 } );  // invalid input: 1st value too small		
 		
 		
+
 		System.out.println( "\n\n## Standard Exam ##\n" );
 					
 		sGradeCalculation = new StandardExamGradeCalculation();
