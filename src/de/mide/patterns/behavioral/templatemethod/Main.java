@@ -1,6 +1,7 @@
 package de.mide.patterns.behavioral.templatemethod;
 
 import de.mide.patterns.behavioral.templatemethod.gradecalc.AbstractGradeCalculation;
+import de.mide.patterns.behavioral.templatemethod.gradecalc.GradeException;
 import de.mide.patterns.behavioral.templatemethod.gradecalc.MockExamGradeCalculation;
 import de.mide.patterns.behavioral.templatemethod.gradecalc.StandardExamGradeCalculation;
 

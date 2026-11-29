@@ -1,4 +1,4 @@
-package de.mide.patterns.behavioral.templatemethod;
+package de.mide.patterns.behavioral.templatemethod.gradecalc;
 
 
 /**

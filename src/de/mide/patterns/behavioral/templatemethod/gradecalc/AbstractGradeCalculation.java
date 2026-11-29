@@ -2,8 +2,6 @@ package de.mide.patterns.behavioral.templatemethod.gradecalc;
 
 import java.util.Optional;
 
-import de.mide.patterns.behavioral.templatemethod.GradeException;
-
 
 /**
  * Class with template method for calculation of final grade
