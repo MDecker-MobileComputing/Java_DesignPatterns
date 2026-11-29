@@ -41,8 +41,7 @@ public class Main {
 		
 		perform( new double[]{ 10.0, 110.0 } ); // invalid input: 2nd value too big
 		
-		perform( new double[]{ -5.0, 90.0 } );  // invalid input: 1st value too small		
-		
+		perform( new double[]{ -5.0, 90.0 } );  // invalid input: 1st value too small				
 		
 
 		System.out.println( "\n\n## Standard Exam ##\n" );
